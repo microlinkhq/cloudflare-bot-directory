@@ -925,6 +925,44 @@
     "signatureAgentUrl": "https://agentreadywebsite.io/.well-known/http-message-signatures-directory"
   },
   {
+    "slug": "agentsiamonitoringbot",
+    "name": "AgentsiaMonitoringBot",
+    "kind": "BOT",
+    "operator": "SCUAD",
+    "operatorUrl": "https://scuad.ai/bots/#agentsiamonitoringbot",
+    "documentationUrl": "https://scuad.ai/bots/#agentsiamonitoringbot",
+    "operatorWebsiteUrl": null,
+    "category": "FEED_FETCHER",
+    "categories": [
+      "FEED_FETCHER"
+    ],
+    "accessLevel": "INTERMEDIARY",
+    "contentUse": "reference",
+    "description": "Checks the feeds, sitemaps and pages of websites a customer follows, to report news. Follows robots.txt.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://monitoring.bot.agentsia.fr/.well-known/http-message-signatures-directory"
+  },
+  {
+    "slug": "agentsiaseobot",
+    "name": "AgentsiaSEOBot",
+    "kind": "BOT",
+    "operator": "SCUAD",
+    "operatorUrl": "https://scuad.ai/bots/#agentsiaseobot",
+    "documentationUrl": "https://scuad.ai/bots/#agentsiaseobot",
+    "operatorWebsiteUrl": null,
+    "category": "SEARCH_ENGINE_OPTIMIZATION",
+    "categories": [
+      "SEARCH_ENGINE_OPTIMIZATION"
+    ],
+    "accessLevel": "INTERMEDIARY",
+    "contentUse": "reference",
+    "description": "Audits the SEO of a customer's own website at their request. Follows robots.txt and Crawl-delay.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://seo.bot.agentsia.fr/.well-known/http-message-signatures-directory"
+  },
+  {
     "slug": "agentsycapturebot",
     "name": "AgentsyCaptureBot",
     "kind": "BOT",
@@ -1175,6 +1213,26 @@
     "signatureAgentUrl": null
   },
   {
+    "slug": "aischemagenauditbot",
+    "name": "AISchemaGenAuditBot",
+    "kind": "BOT",
+    "operator": "AI Schema Gen",
+    "operatorUrl": "https://aischemagen.com/audit-bot",
+    "documentationUrl": "https://aischemagen.com/audit-bot",
+    "operatorWebsiteUrl": null,
+    "category": "SEARCH_ENGINE_OPTIMIZATION",
+    "categories": [
+      "SEARCH_ENGINE_OPTIMIZATION",
+      "MONITORING_AND_ANALYTICS"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "immediate",
+    "description": "Run only by AI Schema Gen. Audits a sample of a site's pages when asked, on customer schedules, or for our research.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://api.aischemagen.com/.well-known/http-message-signatures-directory"
+  },
+  {
     "slug": "aistoreshoppercheck",
     "name": "AIStoreShopperCheck",
     "kind": "BOT",
@@ -1414,6 +1472,26 @@
     "userAgentPatterns": [],
     "userAgents": [],
     "signatureAgentUrl": "https://app.aliapopups.com/.well-known/http-message-signatures-directory"
+  },
+  {
+    "slug": "alien-agent",
+    "name": "Alien Agent",
+    "kind": "BOT",
+    "operator": "Extraterrestrial Intelligence Co",
+    "operatorUrl": "https://ai.alien.org/bot",
+    "documentationUrl": "https://ai.alien.org/bot",
+    "operatorWebsiteUrl": null,
+    "category": "AI_ASSISTANT",
+    "categories": [
+      "AI_ASSISTANT",
+      "COMMERCE"
+    ],
+    "accessLevel": "INTERMEDIARY",
+    "contentUse": "full",
+    "description": "AI agent that opens websites on behalf of Alien app users to complete their tasks. Signed with Web Bot Auth.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://agent.alien.app/.well-known/http-message-signatures-directory"
   },
   {
     "slug": "allafrica-crawler",
@@ -1917,6 +1995,44 @@
     "signatureAgentUrl": "https://api.anchorbrowser.io/.well-known/http-message-signatures-directory"
   },
   {
+    "slug": "angler",
+    "name": "Angler",
+    "kind": "BOT",
+    "operator": "Angler",
+    "operatorUrl": "https://angler.abu.rocks",
+    "documentationUrl": "https://angler.abu.rocks",
+    "operatorWebsiteUrl": null,
+    "category": "AI_ASSISTANT",
+    "categories": [
+      "AI_ASSISTANT"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "immediate",
+    "description": "Fetches public pages for its operator's own research agents. Not used for training models.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://angler.abu.rocks/.well-known/http-message-signatures-directory"
+  },
+  {
+    "slug": "ansidexbot",
+    "name": "AnsidexBot",
+    "kind": "BOT",
+    "operator": "Ansidex",
+    "operatorUrl": "https://ansidex.com/bot",
+    "documentationUrl": "https://ansidex.com/bot",
+    "operatorWebsiteUrl": null,
+    "category": "SEARCH_ENGINE_OPTIMIZATION",
+    "categories": [
+      "SEARCH_ENGINE_OPTIMIZATION"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "reference",
+    "description": "The crawler Ansidex uses to check a business's own website for SEO issues. Honours robots.txt; signed requests.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://ansidex.com/.well-known/http-message-signatures-directory"
+  },
+  {
     "slug": "anticlonebot",
     "name": "AntiCloneBot",
     "kind": "BOT",
@@ -1953,6 +2069,25 @@
     "userAgentPatterns": [],
     "userAgents": [],
     "signatureAgentUrl": "https://antun.am/.well-known/http-message-signatures-directory"
+  },
+  {
+    "slug": "anysearchbot",
+    "name": "AnySearchBot",
+    "kind": "BOT",
+    "operator": "AnySearch",
+    "operatorUrl": "https://crawler.anysearch.com",
+    "documentationUrl": "https://crawler.anysearch.com",
+    "operatorWebsiteUrl": null,
+    "category": "SEARCH_ENGINE_CRAWLER",
+    "categories": [
+      "SEARCH_ENGINE_CRAWLER"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "full",
+    "description": "AnySearchBot indexes public pages, respects robots.txt, signs requests with Web Bot Auth.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://crawler.anysearch.com/.well-known/http-message-signatures-directory"
   },
   {
     "slug": "anysearchuser",
@@ -2161,6 +2296,25 @@
     "userAgentPatterns": [],
     "userAgents": [],
     "signatureAgentUrl": "https://appwatch.ai/.well-known/http-message-signatures-directory"
+  },
+  {
+    "slug": "aprycobot",
+    "name": "AprycoBot",
+    "kind": "BOT",
+    "operator": "Apryco, LLC",
+    "operatorUrl": "https://apryco.com/bot",
+    "documentationUrl": "https://apryco.com/bot",
+    "operatorWebsiteUrl": null,
+    "category": "SEARCH_ENGINE_CRAWLER",
+    "categories": [
+      "SEARCH_ENGINE_CRAWLER"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "reference",
+    "description": "Web crawler for Apryco's search API. Search only, no AI training. Honors robots.txt, signs with Web Bot Auth.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://apryco.com/.well-known/http-message-signatures-directory"
   },
   {
     "slug": "arachnid-shield-api",
@@ -2567,6 +2721,28 @@
     "signatureAgentUrl": "https://asyntai.com/.well-known/http-message-signatures-directory"
   },
   {
+    "slug": "atlasjobsbot",
+    "name": "AtlasJobsBot",
+    "kind": "BOT",
+    "operator": "atlas.jobs",
+    "operatorUrl": "https://atlas.jobs/bot",
+    "documentationUrl": "https://atlas.jobs/bot",
+    "operatorWebsiteUrl": null,
+    "category": "OTHER",
+    "categories": [
+      "OTHER"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "reference",
+    "description": "Reads public job postings on employer career sites and links back to apply. Does an Illinois DBA count as a business?",
+    "userAgentPatterns": [],
+    "userAgents": [
+      "AtlasJobsBot/1.0 (+https://atlas.jobs/bot; job board crawler; contact: bot@atlas.jobs)",
+      "Mozilla/5.0 (compatible; ATLAS job tracker)"
+    ],
+    "signatureAgentUrl": "https://atlas.jobs/.well-known/http-message-signatures-directory"
+  },
+  {
     "slug": "atlassian-bot",
     "name": "atlassian-bot",
     "kind": "BOT",
@@ -2588,6 +2764,25 @@
       "atlassian-bot"
     ],
     "signatureAgentUrl": null
+  },
+  {
+    "slug": "atmita",
+    "name": "Atmita",
+    "kind": "BOT",
+    "operator": "Atmita",
+    "operatorUrl": "https://agent.atmita.com/",
+    "documentationUrl": "https://agent.atmita.com/",
+    "operatorWebsiteUrl": null,
+    "category": "AI_ASSISTANT",
+    "categories": [
+      "AI_ASSISTANT"
+    ],
+    "accessLevel": "INTERMEDIARY",
+    "contentUse": "immediate",
+    "description": "Personal AI agent. Reads pages and acts on sites only when its user asks, on their behalf. No crawling or training.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://agent.atmita.com/.well-known/http-message-signatures-directory"
   },
   {
     "slug": "atticus",
@@ -3249,6 +3444,25 @@
     "signatureAgentUrl": null
   },
   {
+    "slug": "beerseekrbot",
+    "name": "BeerSeekrBot",
+    "kind": "BOT",
+    "operator": "Seekr Group ApS",
+    "operatorUrl": "https://beerseekr.com/bot",
+    "documentationUrl": "https://beerseekr.com/bot",
+    "operatorWebsiteUrl": null,
+    "category": "ACADEMIC_RESEARCH",
+    "categories": [
+      "ACADEMIC_RESEARCH"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "reference",
+    "description": "Price comparison crawler for Beerseekr: indexes beer shops' prices, shows excerpts, links back to the shop.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://beerseekr.com/.well-known/http-message-signatures-directory"
+  },
+  {
     "slug": "belby",
     "name": "Belby",
     "kind": "BOT",
@@ -3606,6 +3820,25 @@
       "BigUpDataBot"
     ],
     "signatureAgentUrl": null
+  },
+  {
+    "slug": "bike-specs",
+    "name": "bike-specs",
+    "kind": "BOT",
+    "operator": "Bike-Specs",
+    "operatorUrl": "https://bike-specs.com/bot/",
+    "documentationUrl": "https://bike-specs.com/bot/",
+    "operatorWebsiteUrl": null,
+    "category": "ACADEMIC_RESEARCH",
+    "categories": [
+      "ACADEMIC_RESEARCH"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "reference",
+    "description": "Bike-Specs, Oregon registry no. 2650889-98, sole proprietor David Nunnerley. See bike-specs.com/about/#who",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://bike-specs.com/.well-known/http-message-signatures-directory"
   },
   {
     "slug": "bikefuchsbot",
@@ -4044,6 +4277,25 @@
     "userAgentPatterns": [],
     "userAgents": [],
     "signatureAgentUrl": "https://bodlens.com/.well-known/http-message-signatures-directory"
+  },
+  {
+    "slug": "bojo-web-bot-auth",
+    "name": "BoJo Web Bot Auth",
+    "kind": "BOT",
+    "operator": "BoJo Consulting",
+    "operatorUrl": "https://bojoconsulting.se/about-our-bot.html",
+    "documentationUrl": "https://bojoconsulting.se/about-our-bot.html",
+    "operatorWebsiteUrl": null,
+    "category": "AI_ASSISTANT",
+    "categories": [
+      "AI_ASSISTANT"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "immediate",
+    "description": "The agent is used for automated, low-traffic sessions for browsing pages as part of assisting with the companys own work",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://bojoconsulting.se/.well-known/http-message-signatures-directory"
   },
   {
     "slug": "boltaudit",
@@ -4748,6 +5000,26 @@
     "signatureAgentUrl": "https://bot.channel99.com/.well-known/http-message-signatures-directory"
   },
   {
+    "slug": "caelo",
+    "name": "Caelo",
+    "kind": "AGENT",
+    "operator": "Caelo Holdings Inc.",
+    "operatorUrl": "https://askcaelo.com/agent",
+    "documentationUrl": "https://askcaelo.com/agent",
+    "operatorWebsiteUrl": null,
+    "category": "AI_ASSISTANT",
+    "categories": [
+      "AI_ASSISTANT",
+      "COMMERCE"
+    ],
+    "accessLevel": "INTERMEDIARY",
+    "contentUse": "immediate",
+    "description": "Personal wellness agent, live today in private beta. Shops and books for users in a browser. Signed with Web Bot Auth.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://api.caelo.life/.well-known/http-message-signatures-directory"
+  },
+  {
     "slug": "calectorbot",
     "name": "CalectorBot",
     "kind": "BOT",
@@ -4980,6 +5252,27 @@
       "Mozilla/5.0 (X11; Linux x86_64; Catchpoint) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/75.0.3770.90 Safari/537.36"
     ],
     "signatureAgentUrl": null
+  },
+  {
+    "slug": "catwalksbot",
+    "name": "CatwalksBot",
+    "kind": "BOT",
+    "operator": "Catwalks",
+    "operatorUrl": "https://catwalks.io/bot",
+    "documentationUrl": "https://catwalks.io/bot",
+    "operatorWebsiteUrl": null,
+    "category": "SEARCH_ENGINE_CRAWLER",
+    "categories": [
+      "SEARCH_ENGINE_CRAWLER"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "reference",
+    "description": "CatwalksBot collects publicly posted job offers from employers' career sites and ATS, for Catwalks job search platform.",
+    "userAgentPatterns": [],
+    "userAgents": [
+      "CatwalksBot/1.0 (+https://catwalks.io/bot)"
+    ],
+    "signatureAgentUrl": "https://catwalks.io/.well-known/http-message-signatures-directory"
   },
   {
     "slug": "cazadorofertas",
@@ -5267,6 +5560,26 @@
     "signatureAgentUrl": null
   },
   {
+    "slug": "chatseo",
+    "name": "ChatSEO",
+    "kind": "AGENT",
+    "operator": "ChatSEO",
+    "operatorUrl": "https://chatseo.app/bot",
+    "documentationUrl": "https://chatseo.app/bot",
+    "operatorWebsiteUrl": null,
+    "category": "AI_ASSISTANT",
+    "categories": [
+      "AI_ASSISTANT",
+      "SEARCH_ENGINE_OPTIMIZATION"
+    ],
+    "accessLevel": "INTERMEDIARY",
+    "contentUse": "full",
+    "description": "AI-powered SEO assistant analyzing user-requested pages; no crawling, indexing, publishing, or fixed IPs.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://api.chatseo.app/.well-known/http-message-signatures-directory"
+  },
+  {
     "slug": "check-host-cc-monitoring",
     "name": "Check-Host.cc - Monitoring",
     "kind": "BOT",
@@ -5462,6 +5775,25 @@
     "userAgentPatterns": [],
     "userAgents": [],
     "signatureAgentUrl": "https://bot.circlin.dev/.well-known/http-message-signatures-directory"
+  },
+  {
+    "slug": "cirqqlesbot",
+    "name": "cirQQlesBot",
+    "kind": "BOT",
+    "operator": "cirQQles",
+    "operatorUrl": "https://cirqqles.com/bot",
+    "documentationUrl": "https://cirqqles.com/bot",
+    "operatorWebsiteUrl": null,
+    "category": "ACADEMIC_RESEARCH",
+    "categories": [
+      "ACADEMIC_RESEARCH"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "full",
+    "description": "Customer website and image data population for requested cirQQles on our platform.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://cirqqles.com/.well-known/http-message-signatures-directory"
   },
   {
     "slug": "cisco-umbrella",
@@ -6558,6 +6890,29 @@
     "signatureAgentUrl": "https://wanted.coffee/.well-known/http-message-signatures-directory"
   },
   {
+    "slug": "cogbot",
+    "name": "CogBot",
+    "kind": "BOT",
+    "operator": "Cognition",
+    "operatorUrl": "https://cognition.com/legal/bot-policy",
+    "documentationUrl": "https://cognition.com/legal/bot-policy",
+    "operatorWebsiteUrl": null,
+    "category": "AI_CRAWLER",
+    "categories": [
+      "AI_CRAWLER"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "full",
+    "description": "Cognition uses bots to gather data from the public web for model development",
+    "userAgentPatterns": [
+      "CogBot"
+    ],
+    "userAgents": [
+      "Mozilla/5.0 (compatible; CogBot/1.0; cogbot@cognition.ai)"
+    ],
+    "signatureAgentUrl": null
+  },
+  {
     "slug": "cognitiveseo",
     "name": "cognitiveSEO Crawler",
     "kind": "BOT",
@@ -6663,6 +7018,27 @@
     "userAgentPatterns": [],
     "userAgents": [],
     "signatureAgentUrl": "https://commercegeek.com/.well-known/http-message-signatures-directory"
+  },
+  {
+    "slug": "complianceplatformbot",
+    "name": "CompliancePlatformBot",
+    "kind": "BOT",
+    "operator": "Ai4L",
+    "operatorUrl": "https://compliance-platform.ai4l.com.au/bot",
+    "documentationUrl": "https://compliance-platform.ai4l.com.au/bot",
+    "operatorWebsiteUrl": null,
+    "category": "AI_ASSISTANT",
+    "categories": [
+      "AI_ASSISTANT",
+      "SEARCH_ENGINE_CRAWLER",
+      "MONITORING_AND_ANALYTICS"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "full",
+    "description": "Scheduled reader of public pages published by Australian regulators, used to keep a compliance libraries updated.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://compliance-platform.ai4l.com.au/.well-known/http-message-signatures-directory"
   },
   {
     "slug": "composal-verify",
@@ -6935,6 +7311,25 @@
       "Convermax/1.0 (+https://docs.convermax.com/indexer)"
     ],
     "signatureAgentUrl": null
+  },
+  {
+    "slug": "cookie-confirm-cookie-scanner",
+    "name": "Cookie Confirm Cookie Scanner",
+    "kind": "BOT",
+    "operator": "Cookie Confirm",
+    "operatorUrl": "https://cookie-scanner.cookieconfirm.com/",
+    "documentationUrl": "https://cookie-scanner.cookieconfirm.com/",
+    "operatorWebsiteUrl": null,
+    "category": "MONITORING_AND_ANALYTICS",
+    "categories": [
+      "MONITORING_AND_ANALYTICS"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "immediate",
+    "description": "Scans a site for cookies and trackers at its owner's request, for their consent banner. Max 8 pages at a time.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://cookie-scanner.cookieconfirm.com/.well-known/http-message-signatures-directory"
   },
   {
     "slug": "cookie-hub",
@@ -7581,6 +7976,25 @@
     "signatureAgentUrl": "https://curlshot.com/.well-known/http-message-signatures-directory"
   },
   {
+    "slug": "curo",
+    "name": "Curo",
+    "kind": "AGENT",
+    "operator": "Curately",
+    "operatorUrl": "https://curo.bot/agent",
+    "documentationUrl": "https://curo.bot/agent",
+    "operatorWebsiteUrl": null,
+    "category": "AI_ASSISTANT",
+    "categories": [
+      "AI_ASSISTANT"
+    ],
+    "accessLevel": "INTERMEDIARY",
+    "contentUse": "immediate",
+    "description": "AI assistant that does recruiting tasks in staffing portals for a signed-in user. Signed requests, not a crawler.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://curo-assist.curately.ai/.well-known/http-message-signatures-directory"
+  },
+  {
     "slug": "cutestat-2",
     "name": "CuteStat",
     "kind": "BOT",
@@ -7975,6 +8389,25 @@
     "signatureAgentUrl": "https://datajar.co/.well-known/http-message-signatures-directory"
   },
   {
+    "slug": "datalisebot",
+    "name": "DataliseBot",
+    "kind": "BOT",
+    "operator": "Datalise Technologies Inc.",
+    "operatorUrl": "https://datalise.ca/bot",
+    "documentationUrl": "https://datalise.ca/bot",
+    "operatorWebsiteUrl": null,
+    "category": "ACADEMIC_RESEARCH",
+    "categories": [
+      "ACADEMIC_RESEARCH"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "full",
+    "description": "Collects council agendas and minutes for datalise.ca. Run by Datalise Technologies Inc., BC, Canada: datalise.ca/company",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://datalise.ca/.well-known/http-message-signatures-directory"
+  },
+  {
     "slug": "dataprovider-com",
     "name": "Dataprovider.com",
     "kind": "BOT",
@@ -8297,6 +8730,25 @@
     "signatureAgentUrl": null
   },
   {
+    "slug": "delistaagent",
+    "name": "DelistaAgent",
+    "kind": "BOT",
+    "operator": "Delista",
+    "operatorUrl": "https://delista.com/agent",
+    "documentationUrl": "https://delista.com/agent",
+    "operatorWebsiteUrl": null,
+    "category": "AI_ASSISTANT",
+    "categories": [
+      "AI_ASSISTANT"
+    ],
+    "accessLevel": "INTERMEDIARY",
+    "contentUse": "immediate",
+    "description": "Searches people-search sites for one person who asked Delista to remove their data under state privacy laws.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://agent.delista.com/.well-known/http-message-signatures-directory"
+  },
+  {
     "slug": "dentalpresence-audit-bot",
     "name": "DentalPresence Audit Bot",
     "kind": "AGENT",
@@ -8508,6 +8960,26 @@
     "signatureAgentUrl": "https://api.dibsirl.com/.well-known/http-message-signatures-directory"
   },
   {
+    "slug": "dibsresearch",
+    "name": "dibsresearch",
+    "kind": "BOT",
+    "operator": "dibsresearch",
+    "operatorUrl": "https://dibsresearch.com/bot",
+    "documentationUrl": "https://dibsresearch.com/bot",
+    "operatorWebsiteUrl": null,
+    "category": "SEARCH_ENGINE_CRAWLER",
+    "categories": [
+      "SEARCH_ENGINE_CRAWLER",
+      "FEED_FETCHER"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "full",
+    "description": "Reads public investor-relations pages of listed companies for a searchable research library. Honours robots.txt.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://dibsresearch.com/.well-known/http-message-signatures-directory"
+  },
+  {
     "slug": "digicert-dcv",
     "name": "DigiCert DCV",
     "kind": "BOT",
@@ -8554,6 +9026,25 @@
       "Digiflazz-Hookshot"
     ],
     "signatureAgentUrl": null
+  },
+  {
+    "slug": "digital-influence-desk",
+    "name": "Digital Influence Desk",
+    "kind": "BOT",
+    "operator": "Sitation",
+    "operatorUrl": "https://digitalinfluence.com/editorial-standards",
+    "documentationUrl": "https://digitalinfluence.com/editorial-standards",
+    "operatorWebsiteUrl": null,
+    "category": "FEED_FETCHER",
+    "categories": [
+      "FEED_FETCHER"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "reference",
+    "description": "Reads news feeds and articles to summarize and link to them on digitalinfluence.com. Obeys robots.txt. Low volume.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://digitalinfluence.com/.well-known/http-message-signatures-directory"
   },
   {
     "slug": "dinteligentbot",
@@ -8766,6 +9257,29 @@
     "userAgentPatterns": [],
     "userAgents": [],
     "signatureAgentUrl": "https://docbeat.ai/.well-known/http-message-signatures-directory"
+  },
+  {
+    "slug": "domaining-radar",
+    "name": "domaining-radar",
+    "kind": "BOT",
+    "operator": "domaining.pt",
+    "operatorUrl": "https://domaining.pt/en/robot",
+    "documentationUrl": "https://domaining.pt/en/robot",
+    "operatorWebsiteUrl": null,
+    "category": "ACADEMIC_RESEARCH",
+    "categories": [
+      "ACADEMIC_RESEARCH"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "full",
+    "description": "Reads public pages of websites linked to Portugal to study Portuguese domain names. Obeys robots.txt.",
+    "userAgentPatterns": [
+      "domaining-radar"
+    ],
+    "userAgents": [
+      "domaining-radar/1.0 (+https://domaining.pt/robot)"
+    ],
+    "signatureAgentUrl": null
   },
   {
     "slug": "dotbot",
@@ -9011,6 +9525,25 @@
       "DuckDuckBot/1.0; (+http://duckduckgo.com/duckduckbot.html)"
     ],
     "signatureAgentUrl": null
+  },
+  {
+    "slug": "dvina",
+    "name": "Dvina",
+    "kind": "BOT",
+    "operator": "Dvina",
+    "operatorUrl": "https://dvina.ai/docs/use-dvina/features/browser-agent",
+    "documentationUrl": "https://dvina.ai/docs/use-dvina/features/browser-agent",
+    "operatorWebsiteUrl": null,
+    "category": "AI_ASSISTANT",
+    "categories": [
+      "AI_ASSISTANT"
+    ],
+    "accessLevel": "INTERMEDIARY",
+    "contentUse": "immediate",
+    "description": "Browses for one signed-in Dvina user, on tasks they ask for. Signs requests; never solves human verification.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://api.dvina.ai/.well-known/http-message-signatures-directory"
   },
   {
     "slug": "eRepublik-tools",
@@ -9843,6 +10376,25 @@
     "signatureAgentUrl": null
   },
   {
+    "slug": "eureka",
+    "name": "Eureka",
+    "kind": "BOT",
+    "operator": "Eureka Classic Listings",
+    "operatorUrl": "https://www.eurekaclassics.com/bot",
+    "documentationUrl": "https://www.eurekaclassics.com/bot",
+    "operatorWebsiteUrl": null,
+    "category": "SEARCH_ENGINE_CRAWLER",
+    "categories": [
+      "SEARCH_ENGINE_CRAWLER"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "reference",
+    "description": "Collects public classic car listings from Australian and NZ dealers and auction houses, and links back to each ad.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://www.eurekaclassics.com/.well-known/http-message-signatures-directory"
+  },
+  {
     "slug": "eurekasearchbot",
     "name": "EurekaSearchBot",
     "kind": "BOT",
@@ -9883,6 +10435,25 @@
     "userAgentPatterns": [],
     "userAgents": [],
     "signatureAgentUrl": "https://crawler.evenentry.com/.well-known/http-message-signatures-directory"
+  },
+  {
+    "slug": "eventplanner-net-bot",
+    "name": "eventplanner-net-bot",
+    "kind": "BOT",
+    "operator": "eventplanner.net",
+    "operatorUrl": "https://www.eventplanner.net/bot",
+    "documentationUrl": "https://www.eventplanner.net/bot",
+    "operatorWebsiteUrl": null,
+    "category": "MONITORING_AND_ANALYTICS",
+    "categories": [
+      "MONITORING_AND_ANALYTICS"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "immediate",
+    "description": "Checks websites, links and images published on eventplanner.net are online and safe. No storage. Follows robots.txt.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://www.eventplanner.net/.well-known/http-message-signatures-directory/eventplanner-net-bot"
   },
   {
     "slug": "events-in-ba",
@@ -10196,6 +10767,25 @@
       "facebookcatalog/1.0"
     ],
     "signatureAgentUrl": null
+  },
+  {
+    "slug": "facklebot",
+    "name": "FackleBot",
+    "kind": "BOT",
+    "operator": "Fackle (operated by Aaron Thomas)",
+    "operatorUrl": "https://fackle.com/bot",
+    "documentationUrl": "https://fackle.com/bot",
+    "operatorWebsiteUrl": null,
+    "category": "SEARCH_ENGINE_CRAWLER",
+    "categories": [
+      "SEARCH_ENGINE_CRAWLER"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "reference",
+    "description": "Metadata indexer for the Fackle search platform; collects homepage title, description, favicon. Honors robots.txt.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://fackle.com/.well-known/http-message-signatures-directory"
   },
   {
     "slug": "factcheckal",
@@ -11037,6 +11627,25 @@
     "signatureAgentUrl": null
   },
   {
+    "slug": "fireloss-scout-county-reader",
+    "name": "FireLoss Scout county reader",
+    "kind": "BOT",
+    "operator": "FireLoss Scout",
+    "operatorUrl": "https://firelossscout.com/reader.html",
+    "documentationUrl": "https://firelossscout.com/reader.html",
+    "operatorWebsiteUrl": null,
+    "category": "ACADEMIC_RESEARCH",
+    "categories": [
+      "ACADEMIC_RESEARCH"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "reference",
+    "description": "Reads public incident and call pages Florida agencies publish, to show reported fires by county. Public pages only.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://firelossscout.com/.well-known/http-message-signatures-directory"
+  },
+  {
     "slug": "firmlyai-bot",
     "name": "FirmlyAI Bot",
     "kind": "BOT",
@@ -11294,6 +11903,25 @@
       "Mozilla/5.0 (compatible; Flowpane/1.0; +https://crawler.flowpane.com)"
     ],
     "signatureAgentUrl": "https://crawler.flowpane.com/.well-known/http-message-signatures-directory"
+  },
+  {
+    "slug": "fluxerlist-webhooks",
+    "name": "FluxerList Webhooks",
+    "kind": "BOT",
+    "operator": "Elele Group LTD",
+    "operatorUrl": "https://docs.fluxerlist.com/webhook-sender",
+    "documentationUrl": "https://docs.fluxerlist.com/webhook-sender",
+    "operatorWebsiteUrl": null,
+    "category": "MONITORING_AND_ANALYTICS",
+    "categories": [
+      "MONITORING_AND_ANALYTICS"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "immediate",
+    "description": "Sends signed webhook notifications from FluxerList to endpoints its users registered and verified.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://fluxerlist.com/.well-known/http-message-signatures-directory"
   },
   {
     "slug": "flyingpress",
@@ -12030,6 +12658,25 @@
       "GhostExplore/1.0 (+https://explore.ghost.org/bot)"
     ],
     "signatureAgentUrl": "https://explore.ghost.org/.well-known/http-message-signatures-directory"
+  },
+  {
+    "slug": "giappomaniabot",
+    "name": "GiappomaniaBot",
+    "kind": "BOT",
+    "operator": "Giappomania",
+    "operatorUrl": "https://giappomania.com/bot",
+    "documentationUrl": "https://giappomania.com/bot",
+    "operatorWebsiteUrl": null,
+    "category": "SEARCH_ENGINE_CRAWLER",
+    "categories": [
+      "SEARCH_ENGINE_CRAWLER"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "reference",
+    "description": "Price comparison crawler for Giappomania. Reads public product data only, honours robots.txt, 1 request/10 s per site.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://giappomania.com/.well-known/http-message-signatures-directory"
   },
   {
     "slug": "gifteasy",
@@ -13420,6 +14067,25 @@
     "signatureAgentUrl": "https://bot.gtmspy.io/.well-known/http-message-signatures-directory"
   },
   {
+    "slug": "gtmtoolkitbot",
+    "name": "GTMToolkitBot",
+    "kind": "BOT",
+    "operator": "Zbigniew Borowski",
+    "operatorUrl": "https://zbigniew.ai/bot",
+    "documentationUrl": "https://zbigniew.ai/bot",
+    "operatorWebsiteUrl": null,
+    "category": "ACADEMIC_RESEARCH",
+    "categories": [
+      "ACADEMIC_RESEARCH"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "full",
+    "description": "Reads public pages of electronics retailers to report shelf visibility to brands. Honors robots.txt, stops if blocked.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://zbigniew.ai/.well-known/http-message-signatures-directory"
+  },
+  {
     "slug": "gtranslate-2",
     "name": "GTranslate",
     "kind": "BOT",
@@ -14134,6 +14800,25 @@
     "signatureAgentUrl": null
   },
   {
+    "slug": "hotticket",
+    "name": "HotTicket",
+    "kind": "BOT",
+    "operator": "Sell With Coco s.r.o.",
+    "operatorUrl": "https://hotticket.ai/bot",
+    "documentationUrl": "https://hotticket.ai/bot",
+    "operatorWebsiteUrl": null,
+    "category": "ACADEMIC_RESEARCH",
+    "categories": [
+      "ACADEMIC_RESEARCH"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "reference",
+    "description": "HotTicket is an event-discovery service. Its crawler reads program pages of venues. It never buys or sells tickets.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://hotticket.ai/.well-known/http-message-signatures-directory"
+  },
+  {
     "slug": "howlopsmonitor",
     "name": "HowlOpsMonitor",
     "kind": "BOT",
@@ -14217,6 +14902,25 @@
       "HttpStatus (+https://httpstatus.io/ua)"
     ],
     "signatureAgentUrl": null
+  },
+  {
+    "slug": "hubriefbot",
+    "name": "HubriefBot",
+    "kind": "BOT",
+    "operator": "hubrief",
+    "operatorUrl": "https://www.hubrief.com/bot",
+    "documentationUrl": "https://www.hubrief.com/bot",
+    "operatorWebsiteUrl": null,
+    "category": "SEARCH_ENGINE_CRAWLER",
+    "categories": [
+      "SEARCH_ENGINE_CRAWLER"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "reference",
+    "description": "Crawler for hubrief, a research directory of labs, facilities, instruments and people. Follows robots.txt crawls slowly.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://www.hubrief.com/.well-known/http-message-signatures-directory"
   },
   {
     "slug": "hubspot-crawler",
@@ -14757,6 +15461,25 @@
     "signatureAgentUrl": null
   },
   {
+    "slug": "ilc-licensebot",
+    "name": "ILC-LicenseBot",
+    "kind": "BOT",
+    "operator": "Internet Licensing Collective",
+    "operatorUrl": "https://internetcollective.org/licensebot",
+    "documentationUrl": "https://internetcollective.org/licensebot",
+    "operatorWebsiteUrl": null,
+    "category": "MONITORING_AND_ANALYTICS",
+    "categories": [
+      "MONITORING_AND_ANALYTICS"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "reference",
+    "description": "Verifies website ownership evidence, robots.txt, and RSL declarations for the Internet Licensing Collective (ILC).",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://internetcollective.org/.well-known/http-message-signatures-directory"
+  },
+  {
     "slug": "imonubot",
     "name": "ImonuBot",
     "kind": "AGENT",
@@ -14856,6 +15579,25 @@
     "userAgentPatterns": [],
     "userAgents": [],
     "signatureAgentUrl": "https://app.indexrise.tech/.well-known/http-message-signatures-directory"
+  },
+  {
+    "slug": "indudexbot",
+    "name": "IndudexBot",
+    "kind": "BOT",
+    "operator": "Indudex",
+    "operatorUrl": "https://indudex.com/about/our-bot",
+    "documentationUrl": "https://indudex.com/about/our-bot",
+    "operatorWebsiteUrl": null,
+    "category": "SEARCH_ENGINE_CRAWLER",
+    "categories": [
+      "SEARCH_ENGINE_CRAWLER"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "reference",
+    "description": "Job search crawler for Indudex: indexes public job ads and links to originals. No AI training. Respects robots.txt.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://indudex.com/.well-known/http-message-signatures-directory"
   },
   {
     "slug": "informujemebot",
@@ -15059,6 +15801,30 @@
     "userAgentPatterns": [],
     "userAgents": [],
     "signatureAgentUrl": "https://insajts.se/.well-known/http-message-signatures-directory"
+  },
+  {
+    "slug": "inso-open-source-data-collection",
+    "name": "INSO Open Source Data Collection",
+    "kind": "BOT",
+    "operator": "INSO",
+    "operatorUrl": "https://osdc.ngosafety.org/about-our-bot",
+    "documentationUrl": "https://osdc.ngosafety.org/about-our-bot",
+    "operatorWebsiteUrl": null,
+    "category": "FEED_FETCHER",
+    "categories": [
+      "FEED_FETCHER",
+      "ACADEMIC_RESEARCH"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "reference",
+    "description": "OSDC eMonitor is run by INSO, the International NGO Safety Organisation.",
+    "userAgentPatterns": [
+      "inso-osdc-bot"
+    ],
+    "userAgents": [
+      "inso-osdc-bot/1.0"
+    ],
+    "signatureAgentUrl": null
   },
   {
     "slug": "inspimarkbot",
@@ -15328,6 +16094,25 @@
     "signatureAgentUrl": null
   },
   {
+    "slug": "iride",
+    "name": "Iride",
+    "kind": "AGENT",
+    "operator": "Iride",
+    "operatorUrl": "https://iride-web.it/about",
+    "documentationUrl": "https://iride-web.it/about",
+    "operatorWebsiteUrl": null,
+    "category": "AI_ASSISTANT",
+    "categories": [
+      "AI_ASSISTANT"
+    ],
+    "accessLevel": "INTERMEDIARY",
+    "contentUse": "immediate",
+    "description": "Voice assistant that browses the web for blind and low-vision people, acting only on each user's spoken request.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://iride-web.it/.well-known/http-message-signatures-directory"
+  },
+  {
     "slug": "ironscout",
     "name": "IronScout",
     "kind": "BOT",
@@ -15488,6 +16273,25 @@
     "signatureAgentUrl": null
   },
   {
+    "slug": "jaimemoralesbot",
+    "name": "JaimeMoralesBot",
+    "kind": "BOT",
+    "operator": "Jaime Morales",
+    "operatorUrl": "https://jaimemorales.es/research-crawler/",
+    "documentationUrl": "https://jaimemorales.es/research-crawler/",
+    "operatorWebsiteUrl": null,
+    "category": "ACADEMIC_RESEARCH",
+    "categories": [
+      "ACADEMIC_RESEARCH"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "reference",
+    "description": "PhD research crawler (UC3M) measuring how sites apply robots.txt and access rules. Respects robots.txt.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://jaimemorales.es/.well-known/http-message-signatures-directory"
+  },
+  {
     "slug": "jellybot",
     "name": "JellyBot",
     "kind": "BOT",
@@ -15627,6 +16431,25 @@
     "userAgentPatterns": [],
     "userAgents": [],
     "signatureAgentUrl": "https://jobluvo.com/.well-known/http-message-signatures-directory"
+  },
+  {
+    "slug": "jobsend",
+    "name": "JobSend",
+    "kind": "BOT",
+    "operator": "JobSend",
+    "operatorUrl": "https://jobsend.ai/bot",
+    "documentationUrl": "https://jobsend.ai/bot",
+    "operatorWebsiteUrl": null,
+    "category": "SEARCH_ENGINE_CRAWLER",
+    "categories": [
+      "SEARCH_ENGINE_CRAWLER"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "reference",
+    "description": "Reads public job postings on employer career sites and job-board APIs to show users matching jobs; respects robots.txt.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://jobsend.ai/.well-known/http-message-signatures-directory"
   },
   {
     "slug": "jobseqbot",
@@ -15940,6 +16763,26 @@
     "signatureAgentUrl": "https://katla.app/.well-known/http-message-signatures-directory"
   },
   {
+    "slug": "kaupinbot",
+    "name": "KaupinBot",
+    "kind": "BOT",
+    "operator": "kaupin.is",
+    "operatorUrl": "https://kaupin.is/kaupinbot",
+    "documentationUrl": "https://kaupin.is/kaupinbot",
+    "operatorWebsiteUrl": null,
+    "category": "ACADEMIC_RESEARCH",
+    "categories": [
+      "ACADEMIC_RESEARCH",
+      "SEARCH_ENGINE_CRAWLER"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "reference",
+    "description": "Price comparison for Iceland. Reads public product pages, follows robots.txt, signs every request with Web Bot Auth.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://kaupin.is/.well-known/http-message-signatures-directory"
+  },
+  {
     "slug": "kb-dk-bot",
     "name": "kb.dk_bot",
     "kind": "BOT",
@@ -16110,6 +16953,25 @@
     "userAgentPatterns": [],
     "userAgents": [],
     "signatureAgentUrl": "https://kiasuprice.com/.well-known/http-message-signatures-directory"
+  },
+  {
+    "slug": "kiff-agent",
+    "name": "KIFF-agent",
+    "kind": "BOT",
+    "operator": "Kiff Agents OÜ",
+    "operatorUrl": "https://agent.kiff.dev",
+    "documentationUrl": "https://agent.kiff.dev",
+    "operatorWebsiteUrl": null,
+    "category": "AI_ASSISTANT",
+    "categories": [
+      "AI_ASSISTANT"
+    ],
+    "accessLevel": "INTERMEDIARY",
+    "contentUse": "immediate",
+    "description": "The hosted browser of tafs. It visits a site only for a person who allowed that site, to do what they asked.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://agent.kiff.dev/.well-known/http-message-signatures-directory"
   },
   {
     "slug": "kimibot",
@@ -16403,6 +17265,25 @@
     "userAgentPatterns": [],
     "userAgents": [],
     "signatureAgentUrl": "https://krasa.one/.well-known/http-message-signatures-directory"
+  },
+  {
+    "slug": "krootkrootkroot",
+    "name": "krootkrootkroot",
+    "kind": "BOT",
+    "operator": "krootkrootkroot",
+    "operatorUrl": "https://krootkrootkroot.co.uk/bot/",
+    "documentationUrl": "https://krootkrootkroot.co.uk/bot/",
+    "operatorWebsiteUrl": null,
+    "category": "ACADEMIC_RESEARCH",
+    "categories": [
+      "ACADEMIC_RESEARCH"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "reference",
+    "description": "Hourly UK wargaming price comparison crawler. Signs requests (Web Bot Auth), obeys robots.txt and Crawl-delay.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://krootkrootkroot.co.uk/.well-known/http-message-signatures-directory"
   },
   {
     "slug": "kulakbot",
@@ -16960,6 +17841,30 @@
     "signatureAgentUrl": "https://api.link.com/.well-known/http-message-signatures-directory"
   },
   {
+    "slug": "linkablebot",
+    "name": "LinkableBot",
+    "kind": "BOT",
+    "operator": "Linkable Ltd",
+    "operatorUrl": "https://www.linkable.link/bot",
+    "documentationUrl": "https://www.linkable.link/bot",
+    "operatorWebsiteUrl": null,
+    "category": "ACADEMIC_RESEARCH",
+    "categories": [
+      "ACADEMIC_RESEARCH",
+      "FEED_FETCHER"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "full",
+    "description": "Reads brands' public store pages so pitches on Linkable describe real products. Obeys robots.txt and Crawl-delay.",
+    "userAgentPatterns": [
+      "LinkableBot/"
+    ],
+    "userAgents": [
+      "Mozilla/5.0 (compatible; LinkableBot/1.0; +https://www.linkable.link/bot)"
+    ],
+    "signatureAgentUrl": null
+  },
+  {
     "slug": "linkcheckerbot",
     "name": "LinkCheckerBot",
     "kind": "BOT",
@@ -17121,7 +18026,7 @@
     "slug": "linkupbot",
     "name": "LinkupBot",
     "kind": "BOT",
-    "operator": null,
+    "operator": "Linkup",
     "operatorUrl": "https://www.linkup.so/bot",
     "documentationUrl": "https://www.linkup.so/bot",
     "operatorWebsiteUrl": null,
@@ -17158,6 +18063,25 @@
     "userAgentPatterns": [],
     "userAgents": [],
     "signatureAgentUrl": "https://listgem.com/.well-known/http-message-signatures-directory"
+  },
+  {
+    "slug": "liveordownbot",
+    "name": "LiveOrDownBot",
+    "kind": "BOT",
+    "operator": "LiveOrDown",
+    "operatorUrl": "https://liveordown.com/about#our-bot",
+    "documentationUrl": "https://liveordown.com/about#our-bot",
+    "operatorWebsiteUrl": null,
+    "category": "MONITORING_AND_ANALYTICS",
+    "categories": [
+      "MONITORING_AND_ANALYTICS"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "immediate",
+    "description": "Uptime monitor for LiveOrDown.com: one GET to each listed service's public homepage every 5 min. Obeys robots.txt.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://liveordown.com/.well-known/http-message-signatures-directory"
   },
   {
     "slug": "livetickrbot",
@@ -17444,6 +18368,25 @@
     "signatureAgentUrl": "https://api.loretennis.com/.well-known/http-message-signatures-directory"
   },
   {
+    "slug": "lotandoriginbot",
+    "name": "LotAndOriginBot",
+    "kind": "BOT",
+    "operator": "Lot & Origin",
+    "operatorUrl": "https://lotandorigin.com/bot",
+    "documentationUrl": "https://lotandorigin.com/bot",
+    "operatorWebsiteUrl": null,
+    "category": "FEED_FETCHER",
+    "categories": [
+      "FEED_FETCHER"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "reference",
+    "description": "Reads specialty food shops' public product feeds nightly to list products, prices and stock, linking to each shop.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://lotandorigin.com/.well-known/http-message-signatures-directory"
+  },
+  {
     "slug": "loudestbot",
     "name": "LoudestBot",
     "kind": "BOT",
@@ -17506,6 +18449,25 @@
     "signatureAgentUrl": null
   },
   {
+    "slug": "lukisibot",
+    "name": "LukisiBot",
+    "kind": "BOT",
+    "operator": "Lukisi",
+    "operatorUrl": "https://lukisi.cl/bot",
+    "documentationUrl": "https://lukisi.cl/bot",
+    "operatorWebsiteUrl": null,
+    "category": "ACADEMIC_RESEARCH",
+    "categories": [
+      "ACADEMIC_RESEARCH"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "full",
+    "description": "Reads public grocery prices of Chilean supermarkets for lukisi.cl. Follows robots.txt, slow pace, signed requests.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://lukisi.cl/.well-known/http-message-signatures-directory"
+  },
+  {
     "slug": "lumia",
     "name": "Lumia",
     "kind": null,
@@ -17542,6 +18504,25 @@
     "userAgentPatterns": [],
     "userAgents": [],
     "signatureAgentUrl": "https://search.lycos.fr/.well-known/http-message-signatures-directory"
+  },
+  {
+    "slug": "lyrabot",
+    "name": "LyraBot",
+    "kind": "BOT",
+    "operator": "Lyra",
+    "operatorUrl": "https://lyrasearch.com/robo",
+    "documentationUrl": "https://lyrasearch.com/robo",
+    "operatorWebsiteUrl": null,
+    "category": "SEARCH_ENGINE_CRAWLER",
+    "categories": [
+      "SEARCH_ENGINE_CRAWLER"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "reference",
+    "description": "Crawler of Lyra, a curated shopping search. Reads public product pages of listed stores and links back to them.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://lyrasearch.com/.well-known/http-message-signatures-directory"
   },
   {
     "slug": "machiniobot",
@@ -17589,8 +18570,9 @@
     "operatorUrl": "https://www.macrobond.com",
     "documentationUrl": "https://www.macrobond.com",
     "operatorWebsiteUrl": "https://www.macrobond.com",
-    "category": "MONITORING_AND_ANALYTICS",
+    "category": "ACADEMIC_RESEARCH",
     "categories": [
+      "ACADEMIC_RESEARCH",
       "MONITORING_AND_ANALYTICS"
     ],
     "accessLevel": "DIRECT",
@@ -17600,7 +18582,7 @@
       "Macrobondbot"
     ],
     "userAgents": [
-      "Mozilla/5.0 (compatible; Macrobondbot +http://redir.macrobond.com/go/bot/)"
+      "Macrobondbot"
     ],
     "signatureAgentUrl": null
   },
@@ -18349,6 +19331,26 @@
     "signatureAgentUrl": null
   },
   {
+    "slug": "meirajobsbot",
+    "name": "MeiraJobsBot",
+    "kind": "BOT",
+    "operator": "2460 Health Tech, Inc.",
+    "operatorUrl": "https://jobs.meira.life/bot/",
+    "documentationUrl": "https://jobs.meira.life/bot/",
+    "operatorWebsiteUrl": null,
+    "category": "SEARCH_ENGINE_CRAWLER",
+    "categories": [
+      "SEARCH_ENGINE_CRAWLER",
+      "ACADEMIC_RESEARCH"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "full",
+    "description": "Reads organ donation and transplant job postings and shows them in full on jobs.meira.life, with pay and hiring data.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://jobs.meira.life/.well-known/http-message-signatures-directory"
+  },
+  {
     "slug": "melonmesabot",
     "name": "MelonMesa Bot",
     "kind": "BOT",
@@ -18934,6 +19936,25 @@
     "signatureAgentUrl": "https://www.minipouce.fr/.well-known/http-message-signatures-directory"
   },
   {
+    "slug": "mirimobot",
+    "name": "mirimoBot",
+    "kind": "BOT",
+    "operator": "Mirimo",
+    "operatorUrl": "https://mirimo.ai/contact",
+    "documentationUrl": "https://mirimo.ai/contact",
+    "operatorWebsiteUrl": null,
+    "category": "SEARCH_ENGINE_CRAWLER",
+    "categories": [
+      "SEARCH_ENGINE_CRAWLER"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "reference",
+    "description": "Mirimo job alert crawler. Reads public job listings on official career pages; obeys robots.txt and rate limits.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://mirimo.ai/.well-known/http-message-signatures-directory"
+  },
+  {
     "slug": "mirrorwebcrawler",
     "name": "MirrorWebCrawler",
     "kind": "BOT",
@@ -18983,10 +20004,10 @@
     "slug": "mistralai-index",
     "name": "MistralAI-Index",
     "kind": "BOT",
-    "operator": null,
+    "operator": "Mistral AI",
     "operatorUrl": "https://docs.mistral.ai/robots",
     "documentationUrl": "https://docs.mistral.ai/robots",
-    "operatorWebsiteUrl": null,
+    "operatorWebsiteUrl": "https://docs.mistral.ai",
     "category": "SEARCH_ENGINE_CRAWLER",
     "categories": [
       "SEARCH_ENGINE_CRAWLER"
@@ -19499,6 +20520,30 @@
     "userAgents": [
       "Mozilla/5.0 (compatible; MuckRack/1.0; +https://muckrack.com)",
       "MuckRackFeedParser/1.0 +https://muckrack.com"
+    ],
+    "signatureAgentUrl": null
+  },
+  {
+    "slug": "musbot",
+    "name": "Musbot",
+    "kind": "BOT",
+    "operator": "Michal Tarbaj",
+    "operatorUrl": "https://mus.sk/musbot-en.html",
+    "documentationUrl": "https://mus.sk/musbot-en.html",
+    "operatorWebsiteUrl": null,
+    "category": "SEARCH_ENGINE_CRAWLER",
+    "categories": [
+      "SEARCH_ENGINE_CRAWLER"
+    ],
+    "accessLevel": "DIRECT",
+    "contentUse": "reference",
+    "description": "Crawler for the mus.sk Slovak search engine: indexes public pages, shows title, snippet and link back in search results.",
+    "userAgentPatterns": [
+      "Musbot/1.0"
+    ],
+    "userAgents": [
+      "Mozilla/5.0 (compatible; Musbot/1.0; +https://mus.sk/musbot-en.html)",
+      "Mozilla/5.0 (X11; Linux x86_64; compatible; Musbot/1.0; +https://mus.sk/musbot-en.html) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
     ],
     "signatureAgentUrl": null
   },
@@ -20077,6 +21122,25 @@
     "signatureAgentUrl": null
   },
   {
+    "slug": "neuralbot-readiness",
+    "name": "NeuralBot-Readiness",
+    "kind": "AGENT",
+    "operator": "Neural Partners",
+    "operatorUrl": "https://www.neuralpartners.ai/bot/",
+    "documentationUrl": "https://www.neuralpartners.ai/bot/",
+    "operatorWebsiteUrl": null,
+    "category": "SEARCH_ENGINE_OPTIMIZATION",
+    "categories": [
+      "SEARCH_ENGINE_OPTIMIZATION"
+    ],
+    "accessLevel": "INTERMEDIARY",
+    "contentUse": "reference",
+    "description": "User-triggered AI-agent readiness scan. Max 24 requests per scan, 1 scan/host/hour. Honors robots.txt. No crawling.",
+    "userAgentPatterns": [],
+    "userAgents": [],
+    "signatureAgentUrl": "https://www.neuralpartners.ai/.well-known/http-message-signatures-directory"
+  },
+  {
     "slug": "new-york-times-newsgathering",
     "name": "New York Times Newsgathering",
     "kind": "BOT",
@@ -20209,1156 +21273,6 @@
     ],
     "userAgents": [
       "Mozilla/4.0 (compatible; MSIE 7.0; Windows NT) NewsNow/1.0"
-    ],
-    "signatureAgentUrl": null
-  },
-  {
-    "slug": "newsscout",
-    "name": "NewsScout",
-    "kind": "BOT",
-    "operator": "Zyxware Technologies",
-    "operatorUrl": "https://newsscout.zygnet.ai/bot",
-    "documentationUrl": "https://newsscout.zygnet.ai/bot",
-    "operatorWebsiteUrl": null,
-    "category": "FEED_FETCHER",
-    "categories": [
-      "FEED_FETCHER"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "reference",
-    "description": "Collects public news pages and feeds for human editors of media portals. Obeys robots.txt (token: NewsScout).",
-    "userAgentPatterns": [],
-    "userAgents": [],
-    "signatureAgentUrl": "https://newsscout.zygnet.ai/.well-known/http-message-signatures-directory"
-  },
-  {
-    "slug": "nexus-inclusion-bot",
-    "name": "Nexus Inclusion Bot",
-    "kind": "BOT",
-    "operator": "Nexus Inclusion",
-    "operatorUrl": "https://www.nexusinclusion.com/about-our-scanner/",
-    "documentationUrl": "https://www.nexusinclusion.com/about-our-scanner/",
-    "operatorWebsiteUrl": null,
-    "category": "MONITORING_AND_ANALYTICS",
-    "categories": [
-      "MONITORING_AND_ANALYTICS",
-      "OTHER"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "full",
-    "description": "Our bot crawls customer websites to discover pages and check for accessibility issues. User initiated or scheduled scans",
-    "userAgentPatterns": [],
-    "userAgents": [],
-    "signatureAgentUrl": "https://www.nexusinclusion.com/.well-known/http-message-signatures-directory"
-  },
-  {
-    "slug": "neyebaktinbot",
-    "name": "NeyeBaktinBot",
-    "kind": "BOT",
-    "operator": "neyebaktin.com",
-    "operatorUrl": "https://neyebaktin.com/bot",
-    "documentationUrl": "https://neyebaktin.com/bot",
-    "operatorWebsiteUrl": null,
-    "category": "ACADEMIC_RESEARCH",
-    "categories": [
-      "ACADEMIC_RESEARCH"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "reference",
-    "description": "Collects public product prices from Turkish online stores for neyebaktin.com price comparison. Obeys robots.txt.",
-    "userAgentPatterns": [],
-    "userAgents": [],
-    "signatureAgentUrl": "https://neyebaktin.com/.well-known/http-message-signatures-directory"
-  },
-  {
-    "slug": "nightrobot",
-    "name": "NightroBot",
-    "kind": "BOT",
-    "operator": "Nightro",
-    "operatorUrl": "https://nightro.ai/bot",
-    "documentationUrl": "https://nightro.ai/bot",
-    "operatorWebsiteUrl": null,
-    "category": "MONITORING_AND_ANALYTICS",
-    "categories": [
-      "MONITORING_AND_ANALYTICS",
-      "SEARCH_ENGINE_OPTIMIZATION"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "reference",
-    "description": "Monitors ad landing pages and audits the sites of businesses that run Google Ads with Nightro. Obeys robots.txt.",
-    "userAgentPatterns": [],
-    "userAgents": [],
-    "signatureAgentUrl": "https://nightro.ai/.well-known/http-message-signatures-directory"
-  },
-  {
-    "slug": "nippanagent",
-    "name": "NippanAgent",
-    "kind": "BOT",
-    "operator": "nippan.org",
-    "operatorUrl": "https://nippan.org/nippan-agent",
-    "documentationUrl": "https://nippan.org/nippan-agent",
-    "operatorWebsiteUrl": null,
-    "category": "AI_ASSISTANT",
-    "categories": [
-      "AI_ASSISTANT"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "immediate",
-    "description": "NippanAgent is a directly operated AI agent for Nippan.org",
-    "userAgentPatterns": [],
-    "userAgents": [],
-    "signatureAgentUrl": "https://nippan.org/.well-known/http-message-signatures-directory"
-  },
-  {
-    "slug": "nitro",
-    "name": "NitroBot",
-    "kind": "BOT",
-    "operator": "NitroPack Ltd",
-    "operatorUrl": "https://nitropack.io/",
-    "documentationUrl": "https://nitropack.io/",
-    "operatorWebsiteUrl": "https://nitropack.io",
-    "category": "SEARCH_ENGINE_OPTIMIZATION",
-    "categories": [
-      "SEARCH_ENGINE_OPTIMIZATION"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "reference",
-    "description": "We run a cloud based site speed optimization solution. As such, we need to make requests to our clients' sites in order to fetch the content that needs to be optimized. We have several sub systems that can fire requests and each one can be identified based on the user agent suffix.",
-    "userAgentPatterns": [
-      "Nitro-"
-    ],
-    "userAgents": [
-      "Nitro-Warmup-Agent",
-      "Nitro-Webhook-Agent",
-      "Nitro-Optimizer-Agent"
-    ],
-    "signatureAgentUrl": null
-  },
-  {
-    "slug": "nixstats",
-    "name": "NixStatsMonitoringBot",
-    "kind": "BOT",
-    "operator": "NixStats",
-    "operatorUrl": "https://www.nixstats.com/",
-    "documentationUrl": "https://www.nixstats.com/",
-    "operatorWebsiteUrl": "https://www.nixstats.com",
-    "category": "MONITORING_AND_ANALYTICS",
-    "categories": [
-      "MONITORING_AND_ANALYTICS"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "immediate",
-    "description": "The NixStatsMonitoringBot is the HTTP monitoring probe for NixStats to monitor website availability and performance.",
-    "userAgentPatterns": [
-      "NIXStatsbot/1.1"
-    ],
-    "userAgents": [
-      "Mozilla/5.0 (compatible; NIXStatsbot/1.1; +http://www.nixstats.com/bot.html)"
-    ],
-    "signatureAgentUrl": null
-  },
-  {
-    "slug": "nodeping",
-    "name": "Nodeping",
-    "kind": "BOT",
-    "operator": "Nodeping",
-    "operatorUrl": "https://nodeping.com/",
-    "documentationUrl": "https://nodeping.com/",
-    "operatorWebsiteUrl": "https://nodeping.com",
-    "category": "MONITORING_AND_ANALYTICS",
-    "categories": [
-      "MONITORING_AND_ANALYTICS"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "immediate",
-    "description": "The NodePing HTTP Monitoring probe monitors customer websites for uptime.",
-    "userAgentPatterns": [
-      "NodePing"
-    ],
-    "userAgents": [
-      "NodePing"
-    ],
-    "signatureAgentUrl": null
-  },
-  {
-    "slug": "noibu",
-    "name": "Noibu JS Beautifier",
-    "kind": "BOT",
-    "operator": "Noibu",
-    "operatorUrl": "https://noibu.com/",
-    "documentationUrl": "https://noibu.com/",
-    "operatorWebsiteUrl": "https://noibu.com",
-    "category": "MONITORING_AND_ANALYTICS",
-    "categories": [
-      "MONITORING_AND_ANALYTICS"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "immediate",
-    "description": "Our microservice downloads js files from our users servers in order to format them and show them a human readable file. This is done to facilitate solving errors associated with said file",
-    "userAgentPatterns": [
-      "Noibu"
-    ],
-    "userAgents": [
-      "Noibu JS Beautifier"
-    ],
-    "signatureAgentUrl": null
-  },
-  {
-    "slug": "noibu-accessibility-crawler",
-    "name": "Noibu Accessibility Crawler",
-    "kind": "BOT",
-    "operator": "Noibu",
-    "operatorUrl": "https://help.noibu.com/articles/2976625810",
-    "documentationUrl": "https://help.noibu.com/articles/2976625810",
-    "operatorWebsiteUrl": "https://noibu.com",
-    "category": "MONITORING_AND_ANALYTICS",
-    "categories": [
-      "MONITORING_AND_ANALYTICS"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "immediate",
-    "description": "Automated accessibility audits of Noibu customers' storefronts, one page load per site, no content reuse",
-    "userAgentPatterns": [],
-    "userAgents": [],
-    "signatureAgentUrl": "https://console.noibu.com/.well-known/http-message-signatures-directory"
-  },
-  {
-    "slug": "noibu-agent",
-    "name": "Noibu Agent",
-    "kind": "BOT",
-    "operator": "Noibu",
-    "operatorUrl": "https://help.noibu.com/articles/5441630110",
-    "documentationUrl": "https://help.noibu.com/articles/5441630110",
-    "operatorWebsiteUrl": "https://noibu.com",
-    "category": "AI_ASSISTANT",
-    "categories": [
-      "AI_ASSISTANT"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "immediate",
-    "description": "Noibu's Autofix agent: reproduces issues, measures Core Web Vitals and verifies fixes on customers' stores, on demand.",
-    "userAgentPatterns": [],
-    "userAgents": [],
-    "signatureAgentUrl": "https://agent.noibu.com/.well-known/http-message-signatures-directory"
-  },
-  {
-    "slug": "noomzybot",
-    "name": "NoomzyBot",
-    "kind": "BOT",
-    "operator": "Noomzy",
-    "operatorUrl": "https://noomzy.app/bot/",
-    "documentationUrl": "https://noomzy.app/bot/",
-    "operatorWebsiteUrl": null,
-    "category": "ACADEMIC_RESEARCH",
-    "categories": [
-      "ACADEMIC_RESEARCH"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "full",
-    "description": "Fetches public grocery prices for Noomzy app users. Cached 12h, 1 request/2s per site, obeys robots.txt.",
-    "userAgentPatterns": [],
-    "userAgents": [],
-    "signatureAgentUrl": "https://noomzy.app/.well-known/http-message-signatures-directory"
-  },
-  {
-    "slug": "noorobot",
-    "name": "Noorobot",
-    "kind": "BOT",
-    "operator": "Noor Digital Agency AB",
-    "operatorUrl": "https://noordigital.com",
-    "documentationUrl": "https://noordigital.com",
-    "operatorWebsiteUrl": "https://noordigital.com",
-    "category": "ADVERTISING_AND_MARKETING",
-    "categories": [
-      "ADVERTISING_AND_MARKETING"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "reference",
-    "description": "Noorobot is an SEO tool that periodically crawls customer websites to provide recommendations and identify potential SEO-impacting problems.",
-    "userAgentPatterns": [
-      "noorobot"
-    ],
-    "userAgents": [
-      "noorobot"
-    ],
-    "signatureAgentUrl": null
-  },
-  {
-    "slug": "nooshub",
-    "name": "Nooshub",
-    "kind": "BOT",
-    "operator": "Nooshub",
-    "operatorUrl": "https://www.nooshub.com",
-    "documentationUrl": "https://www.nooshub.com",
-    "operatorWebsiteUrl": "https://www.nooshub.com",
-    "category": "FEED_FETCHER",
-    "categories": [
-      "FEED_FETCHER"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "reference",
-    "description": "RSS Reader that fetches RSS/Atom feeds",
-    "userAgentPatterns": [
-      "Nooshub"
-    ],
-    "userAgents": [
-      "Mozilla/5.0 (compatible; Nooshub/1.0; +https://www.nooshub.com/statics/bots)"
-    ],
-    "signatureAgentUrl": null
-  },
-  {
-    "slug": "nordaluxagenticcheck",
-    "name": "NordaluxAgenticCheck",
-    "kind": "AGENT",
-    "operator": "Nordalux",
-    "operatorUrl": "https://nordalux.de/tools/ai-check#crawler",
-    "documentationUrl": "https://nordalux.de/tools/ai-check#crawler",
-    "operatorWebsiteUrl": null,
-    "category": "SEARCH_ENGINE_OPTIMIZATION",
-    "categories": [
-      "SEARCH_ENGINE_OPTIMIZATION",
-      "AI_ASSISTANT"
-    ],
-    "accessLevel": "INTERMEDIARY",
-    "contentUse": "reference",
-    "description": "Read-only storefront audits for AI and agentic-commerce readiness using Web Bot Auth.",
-    "userAgentPatterns": [],
-    "userAgents": [],
-    "signatureAgentUrl": "https://nordalux.de/.well-known/http-message-signatures-directory"
-  },
-  {
-    "slug": "norgbot",
-    "name": "NorgBot",
-    "kind": "BOT",
-    "operator": "norg",
-    "operatorUrl": "https://www.norg.ai/bot",
-    "documentationUrl": "https://www.norg.ai/bot",
-    "operatorWebsiteUrl": null,
-    "category": "MONITORING_AND_ANALYTICS",
-    "categories": [
-      "MONITORING_AND_ANALYTICS",
-      "SEARCH_ENGINE_OPTIMIZATION"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "reference",
-    "description": "Audits individual business websites for readability by AI assistants. Not a web indexer; no AI training",
-    "userAgentPatterns": [],
-    "userAgents": [],
-    "signatureAgentUrl": "https://content-craft-api.norg.ai/.well-known/http-message-signatures-directory"
-  },
-  {
-    "slug": "nostocrawlerbot",
-    "name": "NostoCrawlerBot",
-    "kind": "BOT",
-    "operator": "Nosto",
-    "operatorUrl": "https://help.nosto.com/en/articles/586911-nosto-s-bot-crawler-s-header-agent-details",
-    "documentationUrl": "https://help.nosto.com/en/articles/586911-nosto-s-bot-crawler-s-header-agent-details",
-    "operatorWebsiteUrl": "https://help.nosto.com",
-    "category": "ADVERTISING_AND_MARKETING",
-    "categories": [
-      "ADVERTISING_AND_MARKETING"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "immediate",
-    "description": "Mozilla/5.0 (compatible; NostoCrawlerBot/1.0; +http://my.nosto.com/tagging)",
-    "userAgentPatterns": [
-      "NostoCrawlerBot"
-    ],
-    "userAgents": [
-      "Mozilla/5.0 (compatible; NostoCrawlerBot/1.0; +http://my.nosto.com/tagging)"
-    ],
-    "signatureAgentUrl": null
-  },
-  {
-    "slug": "nostra",
-    "name": "Nostra",
-    "kind": "BOT",
-    "operator": "Nostra",
-    "operatorUrl": "https://www.nostra.ai/edge-optimization",
-    "documentationUrl": "https://www.nostra.ai/edge-optimization",
-    "operatorWebsiteUrl": "https://www.nostra.ai",
-    "category": "SEARCH_ENGINE_OPTIMIZATION",
-    "categories": [
-      "SEARCH_ENGINE_OPTIMIZATION"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "reference",
-    "description": "Nostra accelerates site speed for managed web platforms",
-    "userAgentPatterns": [],
-    "userAgents": [],
-    "signatureAgentUrl": "https://bots.nostra.ai/.well-known/http-message-signatures-directory"
-  },
-  {
-    "slug": "notabis-seo-auditor",
-    "name": "NOTABIS SEO Auditor",
-    "kind": "BOT",
-    "operator": "NOTABIS",
-    "operatorUrl": "https://seo.notabis.com/crawler",
-    "documentationUrl": "https://seo.notabis.com/crawler",
-    "operatorWebsiteUrl": null,
-    "category": "SEARCH_ENGINE_OPTIMIZATION",
-    "categories": [
-      "SEARCH_ENGINE_OPTIMIZATION"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "reference",
-    "description": "User-authorized SEO crawler that respects robots.txt, crawl delays, rate limits, and anti-bot controls.",
-    "userAgentPatterns": [
-      "NOTABIS SEO Auditor"
-    ],
-    "userAgents": [
-      "NOTABIS SEO Auditor/1.0 (+https://seo.notabis.com/crawler)"
-    ],
-    "signatureAgentUrl": null
-  },
-  {
-    "slug": "notion-automation",
-    "name": "Notion Automation",
-    "kind": "BOT",
-    "operator": "Notion",
-    "operatorUrl": "https://www.notion.com",
-    "documentationUrl": "https://www.notion.com",
-    "operatorWebsiteUrl": "https://www.notion.com",
-    "category": "MONITORING_AND_ANALYTICS",
-    "categories": [
-      "MONITORING_AND_ANALYTICS"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "immediate",
-    "description": "Notion automation platform that delivers webhooks to customer endpoints.",
-    "userAgentPatterns": [
-      "NotionAutomation"
-    ],
-    "userAgents": [
-      "NotionAutomation"
-    ],
-    "signatureAgentUrl": null
-  },
-  {
-    "slug": "novellum-ai-crawl",
-    "name": "Novellum AI Crawl",
-    "kind": "BOT",
-    "operator": "Novellum",
-    "operatorUrl": "https://crawl.corp.novellum.ai/docs",
-    "documentationUrl": "https://crawl.corp.novellum.ai/docs",
-    "operatorWebsiteUrl": "https://crawl.corp.novellum.ai",
-    "category": "AI_CRAWLER",
-    "categories": [
-      "AI_CRAWLER"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "full",
-    "description": "Novellum.ai is building out tools for building agents. This MCP tool will be used by agents to crawl sites.",
-    "userAgentPatterns": [
-      "Novellum"
-    ],
-    "userAgents": [
-      "Novellum"
-    ],
-    "signatureAgentUrl": "https://crawl.corp.novellum.ai/.well-known/http-message-signatures-directory"
-  },
-  {
-    "slug": "nudge",
-    "name": "Nudge",
-    "kind": "BOT",
-    "operator": "Nudge",
-    "operatorUrl": "https://www.shopwithnudge.com/bot",
-    "documentationUrl": "https://www.shopwithnudge.com/bot",
-    "operatorWebsiteUrl": null,
-    "category": "MONITORING_AND_ANALYTICS",
-    "categories": [
-      "MONITORING_AND_ANALYTICS"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "immediate",
-    "description": "Checks stock on single product pages that shoppers chose to watch in the Nudge iOS app, at a low rate. Stops on request.",
-    "userAgentPatterns": [],
-    "userAgents": [],
-    "signatureAgentUrl": "https://www.shopwithnudge.com/.well-known/http-message-signatures-directory"
-  },
-  {
-    "slug": "nwly-bot",
-    "name": "Nwly Bot",
-    "kind": "BOT",
-    "operator": "Mohamed Radwan",
-    "operatorUrl": "https://api.nwly.site/bot",
-    "documentationUrl": "https://api.nwly.site/bot",
-    "operatorWebsiteUrl": null,
-    "category": "ACADEMIC_RESEARCH",
-    "categories": [
-      "ACADEMIC_RESEARCH",
-      "AI_CRAWLER"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "immediate",
-    "description": "Full: retained news; classifier training. Content-use field locked; new request: 01a1598e-265a-7c86-9b40-92a9fc9cda7f",
-    "userAgentPatterns": [],
-    "userAgents": [],
-    "signatureAgentUrl": "https://api.nwly.site/.well-known/http-message-signatures-directory"
-  },
-  {
-    "slug": "nwsppr",
-    "name": "nwsppr",
-    "kind": "BOT",
-    "operator": "nwsppr",
-    "operatorUrl": "https://www.nwsppr.ai/bot",
-    "documentationUrl": "https://www.nwsppr.ai/bot",
-    "operatorWebsiteUrl": null,
-    "category": "FEED_FETCHER",
-    "categories": [
-      "FEED_FETCHER"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "reference",
-    "description": "Fetches public RSS and Atom news feeds, at most every 15 minutes, to build daily news briefings for marketing teams.",
-    "userAgentPatterns": [],
-    "userAgents": [],
-    "signatureAgentUrl": "https://www.nwsppr.ai/.well-known/http-message-signatures-directory"
-  },
-  {
-    "slug": "oai-adsbot",
-    "name": "OAI-AdsBot",
-    "kind": "BOT",
-    "operator": "OpenAI",
-    "operatorUrl": "https://developers.openai.com/api/docs/bots",
-    "documentationUrl": "https://developers.openai.com/api/docs/bots",
-    "operatorWebsiteUrl": "https://developers.openai.com",
-    "category": "ADVERTISING_AND_MARKETING",
-    "categories": [
-      "ADVERTISING_AND_MARKETING"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "immediate",
-    "description": "OAI-AdsBot is used to validate the safety of web pages submitted as ads on ChatGPT.",
-    "userAgentPatterns": [
-      "OAI-AdsBot"
-    ],
-    "userAgents": [
-      "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; OAI-AdsBot/1.0; +https://openai.com/adsbot"
-    ],
-    "signatureAgentUrl": null
-  },
-  {
-    "slug": "oai-searchbot",
-    "name": "OAI-SearchBot",
-    "kind": "BOT",
-    "operator": "OpenAI",
-    "operatorUrl": "https://platform.openai.com/docs/bots",
-    "documentationUrl": "https://platform.openai.com/docs/bots",
-    "operatorWebsiteUrl": "https://developers.openai.com",
-    "category": "SEARCH_ENGINE_CRAWLER",
-    "categories": [
-      "SEARCH_ENGINE_CRAWLER"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "reference",
-    "description": "OAI-SearchBot is used to link to and surface websites in search results in the SearchGPT prototype",
-    "userAgentPatterns": [
-      "OAI-SearchBot"
-    ],
-    "userAgents": [
-      "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; OAI-SearchBot/1.0; +https://openai.com/searchbot"
-    ],
-    "signatureAgentUrl": null
-  },
-  {
-    "slug": "oav-io-inventory",
-    "name": "OAV.io-Inventory",
-    "kind": "BOT",
-    "operator": "OneAuctionView LLC (OAV.io)",
-    "operatorUrl": "https://crawler.oav.io",
-    "documentationUrl": "https://crawler.oav.io",
-    "operatorWebsiteUrl": null,
-    "category": "ACADEMIC_RESEARCH",
-    "categories": [
-      "ACADEMIC_RESEARCH"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "reference",
-    "description": "Reads vehicle listing pages for car dealers who authorize OAV.io, plus small research samples. Obeys robots.txt.",
-    "userAgentPatterns": [],
-    "userAgents": [],
-    "signatureAgentUrl": "https://crawler.oav.io/.well-known/http-message-signatures-directory"
-  },
-  {
-    "slug": "oav-io-user",
-    "name": "OAV.io-User",
-    "kind": "BOT",
-    "operator": "OneAuctionView LLC",
-    "operatorUrl": "https://app.oav.io/bot",
-    "documentationUrl": "https://app.oav.io/bot",
-    "operatorWebsiteUrl": null,
-    "category": "AI_ASSISTANT",
-    "categories": [
-      "AI_ASSISTANT"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "immediate",
-    "description": "For OAV.io car shoppers: reads a dealer's car/contact pages to send their question, rechecks the car. Obeys robots.txt",
-    "userAgentPatterns": [],
-    "userAgents": [],
-    "signatureAgentUrl": "https://app.oav.io/.well-known/http-message-signatures-directory"
-  },
-  {
-    "slug": "objectivcrawler",
-    "name": "ObjectivCrawler",
-    "kind": "BOT",
-    "operator": "Objectiv LLC",
-    "operatorUrl": "https://objectivbenefits.com/crawler",
-    "documentationUrl": "https://objectivbenefits.com/crawler",
-    "operatorWebsiteUrl": null,
-    "category": "ACADEMIC_RESEARCH",
-    "categories": [
-      "ACADEMIC_RESEARCH",
-      "MONITORING_AND_ANALYTICS"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "reference",
-    "description": "Collects official U.S. statutes and regulations so employers can see the legal duties that apply. Honors robots.txt.",
-    "userAgentPatterns": [
-      "ObjectivCrawler"
-    ],
-    "userAgents": [
-      "ObjectivCrawler/1.0 (+https://objectivbenefits.com/crawler)"
-    ],
-    "signatureAgentUrl": null
-  },
-  {
-    "slug": "objektobot",
-    "name": "ObjektoBot",
-    "kind": "BOT",
-    "operator": "R & R Solutions OÜ",
-    "operatorUrl": "https://bot.objekto.tech/",
-    "documentationUrl": "https://bot.objekto.tech/",
-    "operatorWebsiteUrl": null,
-    "category": "AI_ASSISTANT",
-    "categories": [
-      "AI_ASSISTANT"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "reference",
-    "description": "Fetches datasheets, manuals and declarations for products in a customer's own materials list; obeys robots.txt.",
-    "userAgentPatterns": [],
-    "userAgents": [],
-    "signatureAgentUrl": "https://bot.objekto.tech/.well-known/http-message-signatures-directory"
-  },
-  {
-    "slug": "observer-3",
-    "name": "Observer",
-    "kind": "BOT",
-    "operator": "Obsrvr",
-    "operatorUrl": "https://obsrvr.net/about",
-    "documentationUrl": "https://obsrvr.net/about",
-    "operatorWebsiteUrl": "https://obsrvr.net",
-    "category": "SEARCH_ENGINE_OPTIMIZATION",
-    "categories": [
-      "SEARCH_ENGINE_OPTIMIZATION"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "reference",
-    "description": "Crawler looking for broken links to help improve world wide web as a whole.",
-    "userAgentPatterns": [
-      "obsrvr.net"
-    ],
-    "userAgents": [
-      "Observer/1.0 (+https://obsrvr.net/about; crawler@obsrvr.net)"
-    ],
-    "signatureAgentUrl": null
-  },
-  {
-    "slug": "oclc",
-    "name": "OCLC HZEP",
-    "kind": null,
-    "operator": "OCLC, Inc.",
-    "operatorUrl": "https://www.oclc.org/en/ezproxy/hosting-options.html",
-    "documentationUrl": "https://www.oclc.org/en/ezproxy/hosting-options.html",
-    "operatorWebsiteUrl": "https://www.oclc.org",
-    "category": "SECURITY",
-    "categories": [
-      "SECURITY"
-    ],
-    "accessLevel": "INTERMEDIARY",
-    "contentUse": null,
-    "description": "Hosted EZ Proxy application for OCLC clients",
-    "userAgentPatterns": [
-      "oclc_hzep"
-    ],
-    "userAgents": [
-      "oclc_hzep"
-    ],
-    "signatureAgentUrl": null
-  },
-  {
-    "slug": "octensearchbot",
-    "name": "OctenSearchBot",
-    "kind": "BOT",
-    "operator": "Octen",
-    "operatorUrl": "https://crawler.octen.ai/",
-    "documentationUrl": "https://crawler.octen.ai/",
-    "operatorWebsiteUrl": null,
-    "category": "SEARCH_ENGINE_CRAWLER",
-    "categories": [
-      "SEARCH_ENGINE_CRAWLER"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "reference",
-    "description": "OctenSearchBot is the search engine crawler for Octen, which AI applications use to search the web.",
-    "userAgentPatterns": [],
-    "userAgents": [],
-    "signatureAgentUrl": "https://crawler.octen.ai/.well-known/http-message-signatures-directory"
-  },
-  {
-    "slug": "oddlybot",
-    "name": "OddlyBot",
-    "kind": "BOT",
-    "operator": "oddly",
-    "operatorUrl": "https://myoddly.com/bot",
-    "documentationUrl": "https://myoddly.com/bot",
-    "operatorWebsiteUrl": null,
-    "category": "ACADEMIC_RESEARCH",
-    "categories": [
-      "ACADEMIC_RESEARCH",
-      "SEARCH_ENGINE_CRAWLER"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "reference",
-    "description": "Reads public pages for oddly’s dated record. Obeys robots.txt and crawl-delay, max one page a second, never signs in.",
-    "userAgentPatterns": [],
-    "userAgents": [],
-    "signatureAgentUrl": "https://myoddly.com/.well-known/http-message-signatures-directory"
-  },
-  {
-    "slug": "odosano-bot",
-    "name": "odosano-bot",
-    "kind": "BOT",
-    "operator": "Odosano",
-    "operatorUrl": "https://odosano.com/bot",
-    "documentationUrl": "https://odosano.com/bot",
-    "operatorWebsiteUrl": null,
-    "category": "SEARCH_ENGINE_CRAWLER",
-    "categories": [
-      "SEARCH_ENGINE_CRAWLER"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "reference",
-    "description": "Crawler for Odosano, a vehicle search. Reads public dealer sitemaps and vehicle detail pages to index inventory.",
-    "userAgentPatterns": [],
-    "userAgents": [],
-    "signatureAgentUrl": "https://odosano.com/.well-known/http-message-signatures-directory"
-  },
-  {
-    "slug": "oep-bandeau",
-    "name": "OEP-Bandeau",
-    "kind": "BOT",
-    "operator": "Nezumi",
-    "operatorUrl": "https://nezumi.fr/robot-oep-bandeau.html",
-    "documentationUrl": "https://nezumi.fr/robot-oep-bandeau.html",
-    "operatorWebsiteUrl": null,
-    "category": "ACADEMIC_RESEARCH",
-    "categories": [
-      "ACADEMIC_RESEARCH"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "full",
-    "description": "Reads OEP auction house's public page on interencheres.com to show its upcoming sales in OEP's live auction banner",
-    "userAgentPatterns": [],
-    "userAgents": [],
-    "signatureAgentUrl": "https://nezumi.fr/.well-known/http-message-signatures-directory"
-  },
-  {
-    "slug": "ofertonatorbot",
-    "name": "OfertonatorBot",
-    "kind": "BOT",
-    "operator": "Ofertonator",
-    "operatorUrl": "https://ofertonator.com.br/robo",
-    "documentationUrl": "https://ofertonator.com.br/robo",
-    "operatorWebsiteUrl": null,
-    "category": "ACADEMIC_RESEARCH",
-    "categories": [
-      "ACADEMIC_RESEARCH"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "reference",
-    "description": "Price checker for ofertonator.com.br, a Brazilian deal site. Reads affiliate store pages; obeys robots.txt, no stealth.",
-    "userAgentPatterns": [],
-    "userAgents": [],
-    "signatureAgentUrl": "https://ofertonator.com.br/.well-known/http-message-signatures-directory"
-  },
-  {
-    "slug": "ohdear",
-    "name": "Oh Dear",
-    "kind": "BOT",
-    "operator": "Oh Dear",
-    "operatorUrl": "https://ohdear.app/docs/faq/what-is-the-oh-dear-checker",
-    "documentationUrl": "https://ohdear.app/docs/faq/what-is-the-oh-dear-checker",
-    "operatorWebsiteUrl": "https://ohdear.app",
-    "category": "MONITORING_AND_ANALYTICS",
-    "categories": [
-      "MONITORING_AND_ANALYTICS"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "immediate",
-    "description": "The Oh Dear application availability and performance monitoring checker.",
-    "userAgentPatterns": [
-      "ohdear.app"
-    ],
-    "userAgents": [
-      "Mozilla/5.0 (compatible; OhDear/1.1; +https://ohdear.app/checker",
-      "OhDear.app (+https://ohdear.app/docs/checks/uptime)"
-    ],
-    "signatureAgentUrl": null
-  },
-  {
-    "slug": "okidokesbot",
-    "name": "OkidokesBot",
-    "kind": "BOT",
-    "operator": "Okidokes, Inc.",
-    "operatorUrl": "https://okidokes.com/okidokesbot",
-    "documentationUrl": "https://okidokes.com/okidokesbot",
-    "operatorWebsiteUrl": null,
-    "category": "SEARCH_ENGINE_CRAWLER",
-    "categories": [
-      "SEARCH_ENGINE_CRAWLER"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "reference",
-    "description": "Reads public product listings for Okidokes, a product discovery app that links shoppers back to each store.",
-    "userAgentPatterns": [],
-    "userAgents": [],
-    "signatureAgentUrl": "https://bot.okidokes.com/.well-known/http-message-signatures-directory"
-  },
-  {
-    "slug": "okx-dolphin-crawler",
-    "name": "OKX-dolphin-crawler",
-    "kind": "BOT",
-    "operator": "OKX",
-    "operatorUrl": "https://web3.okx.com/security/crawler-allowlist",
-    "documentationUrl": "https://web3.okx.com/security/crawler-allowlist",
-    "operatorWebsiteUrl": "https://web3.okx.com",
-    "category": "SECURITY",
-    "categories": [
-      "SECURITY"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "immediate",
-    "description": "OKX Dolphin Crawler simulates visits to target web pages as part of malicious dApp scanning",
-    "userAgentPatterns": [
-      "OKX-dolphin-crawler"
-    ],
-    "userAgents": [
-      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/110.0.0.0 Safari/537.36 OKX-dolphin-crawler"
-    ],
-    "signatureAgentUrl": null
-  },
-  {
-    "slug": "olli",
-    "name": "olli",
-    "kind": "AGENT",
-    "operator": "olli",
-    "operatorUrl": "https://hiolli.com/agent/",
-    "documentationUrl": "https://hiolli.com/agent/",
-    "operatorWebsiteUrl": null,
-    "category": "AI_ASSISTANT",
-    "categories": [
-      "AI_ASSISTANT"
-    ],
-    "accessLevel": "INTERMEDIARY",
-    "contentUse": "immediate",
-    "description": "Personal assistant that browses sites on its user’s request, asks before acting and never solves CAPTCHAs.",
-    "userAgentPatterns": [],
-    "userAgents": [],
-    "signatureAgentUrl": "https://agent.hiolli.com/.well-known/http-message-signatures-directory"
-  },
-  {
-    "slug": "omim-litrack-2",
-    "name": "OMIM Litrack",
-    "kind": "BOT",
-    "operator": "Johns Hopkins University",
-    "operatorUrl": "https://omim.org",
-    "documentationUrl": "https://omim.org",
-    "operatorWebsiteUrl": "https://omim.org",
-    "category": "ACADEMIC_RESEARCH",
-    "categories": [
-      "ACADEMIC_RESEARCH"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "full",
-    "description": "OMIM Litrack is a literature tracking crawler",
-    "userAgentPatterns": [
-      "OMIM-Litrack"
-    ],
-    "userAgents": [
-      "Mozilla/5.0 (compatible; OMIM-Litrack/1.0; +https://omim.org/static/omim/litrack.txt)"
-    ],
-    "signatureAgentUrl": null
-  },
-  {
-    "slug": "omnisend",
-    "name": "Omnisend",
-    "kind": "BOT",
-    "operator": "Omnisend",
-    "operatorUrl": "https://bots.omnisend.io/cf.txt",
-    "documentationUrl": "https://bots.omnisend.io/cf.txt",
-    "operatorWebsiteUrl": "https://bots.omnisend.io",
-    "category": "MONITORING_AND_ANALYTICS",
-    "categories": [
-      "MONITORING_AND_ANALYTICS"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "immediate",
-    "description": "Bot for checking omnisend integration in woocommerce shops and shopify",
-    "userAgentPatterns": [
-      "Omnisend"
-    ],
-    "userAgents": [
-      "Omnisend/1.0"
-    ],
-    "signatureAgentUrl": null
-  },
-  {
-    "slug": "omnivery-webhook",
-    "name": "Omnivery Webhook",
-    "kind": "BOT",
-    "operator": "Omnivery",
-    "operatorUrl": "https://omnivery.com/docs/guide/domains/webhooks",
-    "documentationUrl": "https://omnivery.com/docs/guide/domains/webhooks",
-    "operatorWebsiteUrl": null,
-    "category": "MONITORING_AND_ANALYTICS",
-    "categories": [
-      "MONITORING_AND_ANALYTICS"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "immediate",
-    "description": "Omnivery webhooks provide event data related to message and engagement events.",
-    "userAgentPatterns": [
-      "Omnivery"
-    ],
-    "userAgents": [
-      "Omnivery Webhook Engine/1.0"
-    ],
-    "signatureAgentUrl": null
-  },
-  {
-    "slug": "onb-bot",
-    "name": "ONB Bot",
-    "kind": "BOT",
-    "operator": "National Libary Austria",
-    "operatorUrl": "https://webarchiv.onb.ac.at/faq",
-    "documentationUrl": "https://webarchiv.onb.ac.at/faq",
-    "operatorWebsiteUrl": null,
-    "category": "ACADEMIC_RESEARCH",
-    "categories": [
-      "ACADEMIC_RESEARCH"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "reference",
-    "description": "Acadamic Web Archiving Bot to preserve the Austrian Web",
-    "userAgentPatterns": [
-      "ONB_Bot"
-    ],
-    "userAgents": [
-      "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 +ONB_Bot_Btrix_1.14.1_onb,https://webarchiv.onb.ac.at/robot"
-    ],
-    "signatureAgentUrl": null
-  },
-  {
-    "slug": "oncrawl",
-    "name": "OnCrawl",
-    "kind": "BOT",
-    "operator": "Oncrawl",
-    "operatorUrl": "https://www.oncrawl.com/",
-    "documentationUrl": "https://www.oncrawl.com/",
-    "operatorWebsiteUrl": "https://www.oncrawl.com",
-    "category": "SEARCH_ENGINE_OPTIMIZATION",
-    "categories": [
-      "SEARCH_ENGINE_OPTIMIZATION"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "reference",
-    "description": "Enterprise SEO platform powered by the industry-leading SEO Crawler and Log Analyzer",
-    "userAgentPatterns": [
-      "www.oncrawl.com"
-    ],
-    "userAgents": [
-      "Mozilla/5.0 (compatible; OnCrawl Mobile/1.0; +http://www.oncrawl.com/)",
-      "Mozilla/5.0 (iPhone; CPU iPhone OS 8_3 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) Version/8.0 Mobile/12F70 Safari/600.1.4 (compatible; OnCrawl Mobile/1.0; +http://www.oncrawl.com/)"
-    ],
-    "signatureAgentUrl": null
-  },
-  {
-    "slug": "one-leil-es",
-    "name": "ONE Leilões",
-    "kind": "BOT",
-    "operator": "ONE C&L",
-    "operatorUrl": "https://oneleiloes.com.br/robo-de-coleta",
-    "documentationUrl": "https://oneleiloes.com.br/robo-de-coleta",
-    "operatorWebsiteUrl": null,
-    "category": "SEARCH_ENGINE_CRAWLER",
-    "categories": [
-      "SEARCH_ENGINE_CRAWLER"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "reference",
-    "description": "Aggregator of public real-estate auctions in Brazil. Low-rate daily reads, no login, signed via Web Bot Auth.",
-    "userAgentPatterns": [],
-    "userAgents": [],
-    "signatureAgentUrl": "https://oneleiloes.com.br/.well-known/http-message-signatures-directory"
-  },
-  {
-    "slug": "onetrust-cmp-scanner",
-    "name": "Onetrust CMP Scanner",
-    "kind": "BOT",
-    "operator": "OneTrust, LLC.",
-    "operatorUrl": "https://www.onetrust.com/",
-    "documentationUrl": "https://www.onetrust.com/",
-    "operatorWebsiteUrl": "https://www.onetrust.com",
-    "category": "MONITORING_AND_ANALYTICS",
-    "categories": [
-      "MONITORING_AND_ANALYTICS"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "immediate",
-    "description": "It identifies and categorizes cookies and tracking tech on customers site, pages, forms, tags, storage, and cookies",
-    "userAgentPatterns": [
-      "OneTrust"
-    ],
-    "userAgents": [
-      "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.6099.199 Safari/537.36;OneTrust;"
-    ],
-    "signatureAgentUrl": null
-  },
-  {
-    "slug": "online-webceo-bot",
-    "name": "Online Webceo Bot",
-    "kind": "BOT",
-    "operator": "Online Webceo",
-    "operatorUrl": "https://www.webceo.com/webceo-bots.htm",
-    "documentationUrl": "https://www.webceo.com/webceo-bots.htm",
-    "operatorWebsiteUrl": "https://www.webceo.com",
-    "category": "SEARCH_ENGINE_OPTIMIZATION",
-    "categories": [
-      "SEARCH_ENGINE_OPTIMIZATION"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "reference",
-    "description": "A bot associated with WebCEO, a company that provides SEO tools and services",
-    "userAgentPatterns": [
-      "online-webceo-bot"
-    ],
-    "userAgents": [
-      "Mozilla/5.0 (compatible; online-webceo-bot/1.0; +http://online.webceo.com)"
-    ],
-    "signatureAgentUrl": null
-  },
-  {
-    "slug": "onlineornot",
-    "name": "OnlineOrNot Monitor",
-    "kind": "BOT",
-    "operator": "OnlineOrNot",
-    "operatorUrl": "https://onlineornot.com/",
-    "documentationUrl": "https://onlineornot.com/",
-    "operatorWebsiteUrl": "https://onlineornot.com",
-    "category": "MONITORING_AND_ANALYTICS",
-    "categories": [
-      "MONITORING_AND_ANALYTICS"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "immediate",
-    "description": "OnlineOrNot provides website monitoring in the form of uptime checks and page speed tests.",
-    "userAgentPatterns": [
-      "OnlineOrNot"
-    ],
-    "userAgents": [
-      "OnlineOrNot.com_bot_1.0_(https://onlineornot.com)"
-    ],
-    "signatureAgentUrl": null
-  },
-  {
-    "slug": "onthepluto-feed-fetcher",
-    "name": "onthepluto feed fetcher",
-    "kind": "BOT",
-    "operator": "onthepluto",
-    "operatorUrl": "https://onthepluto.com/bot",
-    "documentationUrl": "https://onthepluto.com/bot",
-    "operatorWebsiteUrl": null,
-    "category": "FEED_FETCHER",
-    "categories": [
-      "FEED_FETCHER"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "reference",
-    "description": "Reads public RSS/Atom feeds of ~400 news outlets for onthepluto.com: headlines and links only; obeys robots.txt.",
-    "userAgentPatterns": [
-      "onthepluto"
-    ],
-    "userAgents": [
-      "Mozilla/5.0 (compatible; onthepluto/1.0; +https://onthepluto.com/bot)",
-      "onthepluto-reader/1.0 (+https://onthepluto.com/bot)"
-    ],
-    "signatureAgentUrl": null
-  },
-  {
-    "slug": "onticabot-2",
-    "name": "OnticaBot",
-    "kind": "BOT",
-    "operator": "Ontica Pty Ltd",
-    "operatorUrl": "https://ontica.com.au",
-    "documentationUrl": "https://ontica.com.au",
-    "operatorWebsiteUrl": "https://ontica.com.au",
-    "category": "MONITORING_AND_ANALYTICS",
-    "categories": [
-      "MONITORING_AND_ANALYTICS"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "reference",
-    "description": "Feed-fetching crawler that discovers and fetches public articles for curated content feeds",
-    "userAgentPatterns": [
-      "OnticaBot"
-    ],
-    "userAgents": [
-      "OnticaBot/1.0 (+https://ontica.com.au/bot)"
-    ],
-    "signatureAgentUrl": "https://ontica.com.au/.well-known/http-message-signatures-directory"
-  },
-  {
-    "slug": "onvybebot",
-    "name": "OnVybeBot",
-    "kind": "BOT",
-    "operator": "OnVybe, Inc.",
-    "operatorUrl": "https://onvybe.com/bot",
-    "documentationUrl": "https://onvybe.com/bot",
-    "operatorWebsiteUrl": null,
-    "category": "SEARCH_ENGINE_CRAWLER",
-    "categories": [
-      "SEARCH_ENGINE_CRAWLER"
-    ],
-    "accessLevel": "DIRECT",
-    "contentUse": "reference",
-    "description": "Indexes public event listings for OnVybe's nightlife discovery app. Respects robots.txt and links back to source.",
-    "userAgentPatterns": [],
-    "userAgents": [],
-    "signatureAgentUrl": "https://onvybe.com/.well-known/http-message-signatures-directory"
-  },
-  {
-    "slug": "open-systems-swg",
-    "name": "Open Systems SWG Proxy",
-    "kind": null,
-    "operator": "Open Systems AG",
-    "operatorUrl": "https://www.open-systems.com/sase/secure-web-gateway/",
-    "documentationUrl": "https://www.open-systems.com/sase/secure-web-gateway/",
-    "operatorWebsiteUrl": "https://www.open-systems.com",
-    "category": "SECURITY",
-    "categories": [
-      "SECURITY"
-    ],
-    "accessLevel": "INTERMEDIARY",
-    "contentUse": null,
-    "description": "Open Systems AG operates a cloud-based Secure Web Gateway (SWG) used by enterprise customers with users around the globe to proxy outbound web traffic.",
-    "userAgentPatterns": [
-      "open-systems-swg"
-    ],
-    "userAgents": [
-      "open-systems-swg"
     ],
     "signatureAgentUrl": null
   }
